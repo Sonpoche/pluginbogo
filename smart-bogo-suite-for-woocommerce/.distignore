@@ -1,0 +1,107 @@
+# Development Files
+/.git
+/.github
+/node_modules
+/vendor
+/tests
+/build
+/src
+/docs
+
+# Configuration Files
+.distignore
+.gitignore
+.editorconfig
+.eslintrc
+.stylelintrc
+composer.json
+composer.lock
+package.json
+package-lock.json
+phpcs.xml
+phpunit.xml
+webpack.config.js
+gulpfile.js
+gruntfile.js
+
+# Documentation
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+SECURITY.md
+PULL_REQUEST_TEMPLATE.md
+ISSUE_TEMPLATE.md
+
+# Development Scripts
+bin/
+scripts/
+tools/
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+.#*
+
+# Source Maps
+*.map
+
+# Coverage Reports
+/coverage/
+/.nyc_output/
+
+# Premium Files (if any)
+/premium/
+/pro/
+
+# Development Assets
+/assets/screenshots-original/
+/assets/mockups/
+/assets/design/
+
+# Build Tools Output
+/dist/temp/
+/release/
+
+# Environment Files
+.env*
+
+# Backup Files
+*.bak
+*.backup
+*.sql
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+
+# Original Design Files
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd

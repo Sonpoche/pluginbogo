@@ -1,0 +1,97 @@
+# IDE Files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Dependencies
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# Build Files
+/build/temp/
+/dist/
+*.map
+*.min.css
+*.min.js
+
+# Development Files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime Files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage Reports
+/coverage/
+/.nyc_output/
+/tests/coverage/
+
+# WordPress Files
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/upgrade/
+
+# Plugin Development
+*.sql
+*.tar.gz
+*.zip
+release/
+.release/
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+.#*
+
+# Compiled Files
+*.compiled
+
+# Sensitive Data
+secrets.json
+.secrets
+
+# Plugin Specific
+/premium/
+/pro/
+freemius/
+/assets/screenshots-original/
+/docs/internal/
+
+# Translation Files (keep .pot, ignore compiled)
+*.mo
+!languages/*.mo
+
+# Backup Files
+*.bak
+*.backup
